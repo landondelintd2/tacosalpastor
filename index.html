@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Taquería Los Sarapes — Los mejores tacos de Ecatepec. Pastor, gringas, volcanes, alambres y más. Abierto todos los días.">
+
+<title>Taquería Los Sarapes</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header id="header">
+
+  <div class="logo">
+    <img src="./logo.jpg.jpeg" alt="Los Sarapes Logo">
+    <div>
+      <h1>Los Sarapes</h1>
+      <p>Tacos y Parrilla 🔥</p>
+    </div>
+  </div>
+
+  <nav id="nav">
+    <a href="#">Inicio</a>
+    <a href="#menu">Menú</a>
+    <a href="#galeria">Galería</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+
+  <div class="hero-particles">
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+  </div>
+
+  <div class="hero-content">
+    <span class="hero-badge">📍 Ecatepec, Estado de México</span>
+    <h2>Los mejores tacos<br>de Ecatepec 🔥</h2>
+    <p>Pastor, gringas, volcanes, alambres y mucho más.<br>Sabor mexicano auténtico todos los días 🌮</p>
+    <div class="hero-buttons">
+      <a href="#menu"><button>Ver menú</button></a>
+      <a href="https://wa.me/525621604532" target="_blank"><button class="btn2">Ordenar ahora</button></a>
+    </div>
+  </div>
+
+  <div class="hero-scroll-indicator">
+    <div class="scroll-arrow"></div>
+  </div>
+
+</section>
+
+<!-- STATS -->
+
+<section class="stats">
+  <div class="stats-container reveal">
+    <div class="stat-item">
+      <div class="stat-num-wrap">
+        <span class="stat-number" data-target="12">0</span><span class="stat-plus">+</span>
+      </div>
+      <p>Años de sabor</p>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num-wrap">
+        <span class="stat-number" data-target="500">0</span><span class="stat-plus">+</span>
+      </div>
+      <p>Clientes diarios</p>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num-wrap">
+        <span class="stat-number" data-target="15">0</span><span class="stat-plus">+</span>
+      </div>
+      <p>Especialidades</p>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num-wrap">
+        <span class="stat-number" data-target="100">0</span><span class="stat-plus">%</span>
+      </div>
+      <p>Ingredientes frescos</p>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+
+<section class="menu" id="menu">
+
+  <div class="section-header reveal">
+    <span class="section-tag">Nuestro Menú</span>
+    <h2>Nuestras Especialidades 🌮</h2>
+  </div>
+
+  <div class="menu-categorias reveal">
+    <button class="cat-btn active" data-cat="especialidades">⭐ Especialidades</button>
+    <button class="cat-btn" data-cat="vendidos">🔥 Más Vendidos</button>
+    <button class="cat-btn" data-cat="tacos">🌮 Tacos</button>
+    <button class="cat-btn" data-cat="chef">👑 Del Chef</button>
+  </div>
+
+  <!-- ESPECIALIDADES -->
+
+  <div class="menu-seccion active" id="cat-especialidades">
+    <div class="menu-container">
+
+      <div class="menu-card reveal">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1613514785940-daed07799d9b?q=80&w=1200&auto=format&fit=crop" alt="Tacos al Pastor">
+          <span class="card-badge">🔥 Popular</span>
+        </div>
+        <div class="card-body">
+          <h3>Tacos al Pastor</h3>
+          <p class="card-desc">Carne al pastor, piña, cilantro, cebolla y salsa verde o roja.</p>
+          <div class="card-footer">
+            <span class="card-price">$12</span>
+            <a href="https://wa.me/525621604532?text=Hola%2C%20quiero%20pedir%20Tacos%20al%20Pastor%20%F0%9F%8C%AE" target="_blank" class="card-order">Pedir 🛒</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card reveal">
+        <div class="card-img-wrap">
+          <img src="https://imgs.search.brave.com/EgbloNmcTLyC9bou6p6_-qOgD8Kukyo2sy8YyBLngmw/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvMTQ5/MDQwNDcwNy9wdC9m/b3RvL2hhbmRzLW9m/LWEtcGVyc29uLXBy/ZXBhcmluZy1hLWdy/aW5nYS1wYXN0b3It/YS1sYS1kaWFibGEt/Y29saW1hLW1leGlj/by5qcGc_cz02MTJ4/NjEyJnc9MCZrPTIw/JmM9d19MV1czOC1N/RXZOekV6WDVfMU1v/RW9CdFlqbFNub3RD/dmY0M2hBX3Y1QT0" alt="Gringa">
+          <span class="card-badge">⭐ Especial</span>
+        </div>
+        <div class="card-body">
+          <h3>Gringa</h3>
+          <p class="card-desc">Tortilla de harina, queso Oaxaca derretido y pastor jugoso.</p>
+          <div class="card-footer">
+            <span class="card-price">$60</span>
+            <a href="https://wa.me/525621604532?text=Hola%2C%20quiero%20pedir%20una%20Gringa%20%F0%9F%8C%AE" target="_blank" class="card-order">Pedir 🛒</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card reveal">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1604467715878-83e57e8bc129?q=80&w=1200&auto=format&fit=crop" alt="Alambre">
+          <span class="card-badge">🌶️ Sabroso</span>
+        </div>
+        <div class="card-body">
+          <h3>Alambre</h3>
+          <p class="card-desc">Pastor, queso fundido, cebolla caramelizada y morrón.</p>
+          <div class="card-footer">
+            <span class="card-price">$120</span>
+            <a href="https://wa.me/525621604532?text=Hola%2C%20quiero%20pedir%20un%20Alambre%20%F0%9F%8C%AE" target="_blank" class="card-order">Pedir 🛒</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- MAS VENDIDOS -->
+
+  <div class="menu-seccion" id="cat-vendidos">
+    <div class="menu-container">
+
+      <div class="menu-card reveal">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1625944230945-1b7dd3b949ab?q=80&w=1200&auto=format&fit=crop" alt="Volcán">
+          <span class="card-badge">🔥 #1 Vendido</span>
+        </div>
+        <div class="card-body">
+          <h3>Volcán</h3>
+          <p class="card-desc">Tortilla crujiente con queso fundido y pastor al trompo.</p>
+          <div class="card-footer">
+            <span class="card-price">$50</span>
+            <a href="https://wa.me/525621604532?text=Hola%2C%20quiero%20pedir%20un%20Volc%C3%A1n%20%F0%9F%8C%AE" target="_blank" class="card-order">Pedir 🛒</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card reveal">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1599974579688-8dbdd335c77f?q=80&w=1200&auto=format&fit=crop" alt="Torta al Pastor">
+          <span class="card-badge">⭐ Favorito</span>
+        </div>
+        <div class="card-body">
+          <h3>Torta al Pastor</h3>
+          <p class="card-desc">Pastor, queso, aguacate, frijoles y salsa especial de la casa.</p>
+          <div class="card-footer">
+            <span class="card-price">$55</span>
+            <a href="https://wa.me/525621604532?text=Hola%2C%20quiero%20pedir%20una%20Torta%20al%20Pastor%20%F0%9F%8C%AE" target="_blank" class="card-order">Pedir 🛒</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card reveal">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1550317138-10000687a72b?q=80&w=1200&auto=format&fit=crop" alt="Burrito">
+          <span class="card-badge">🌯 Contundente</span>
+        </div>
+        <div class="card-body">
+          <h3>Burrito</h3>
+          <p class="card-desc">Burrito a elegir: bistec, pastor o suadero con todo.</p>
+          <div class="card-footer">
+            <span class="card-price">$60</span>
+            <a href="https://wa.me/525621604532?text=Hola%2C%20quiero%20pedir%20un%20Burrito%20%F0%9F%8C%AE" target="_blank" class="card-order">Pedir 🛒</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- TACOS -->
+
+  <div class="menu-seccion" id="cat-tacos">
+    <div class="menu-container">
+
+      <div class="menu-card reveal">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1613514785940-daed07799d9b?q=80&w=1200&auto=format&fit=crop" alt="Taco Campechano">
+          <span class="card-badge">🔥 Clásico</span>
+        </div>
+        <div class="card-body">
+          <h3>Taco Campechano</h3>
+          <p class="card-desc">La combinación perfecta: pastor y bistec con salsa especial.</p>
+          <div class="card-footer">
+            <span class="card-price">$18</span>
+            <a href="https://wa.me/525621604532?text=Hola%2C%20quiero%20pedir%20Tacos%20Campechanos%20%F0%9F%8C%AE" target="_blank" class="card-order">Pedir 🛒</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card reveal">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1604467715878-83e57e8bc129?q=80&w=1200&auto=format&fit=crop" alt="Taco de Suadero">
+          <span class="card-badge">🥩 Jugoso</span>
+        </div>
+        <div class="card-body">
+          <h3>Taco de Suadero</h3>
+          <p class="card-desc">Suadero jugoso y tierno con cebolla, cilantro y salsa.</p>
+          <div class="card-footer">
+            <span class="card-price">$20</span>
+            <a href="https://wa.me/525621604532?text=Hola%2C%20quiero%20pedir%20Tacos%20de%20Suadero%20%F0%9F%8C%AE" target="_blank" class="card-order">Pedir 🛒</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- CHEF -->
+
+  <div class="menu-seccion" id="cat-chef">
+    <div class="menu-container">
+
+      <div class="menu-card reveal">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?q=80&w=1200&auto=format&fit=crop" alt="Agua de Horchata">
+          <span class="card-badge">🥤 Refrescante</span>
+        </div>
+        <div class="card-body">
+          <h3>Agua de Horchata</h3>
+          <p class="card-desc">Agua fresca natural preparada el mismo día, bien fría.</p>
+          <div class="card-footer">
+            <span class="card-price">$35</span>
+            <a href="https://wa.me/525621604532?text=Hola%2C%20quiero%20pedir%20Agua%20de%20Horchata%20%F0%9F%8C%AE" target="_blank" class="card-order">Pedir 🛒</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card reveal">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?q=80&w=1200&auto=format&fit=crop" alt="Refresco">
+          <span class="card-badge">🥤 Clásico</span>
+        </div>
+        <div class="card-body">
+          <h3>Refresco</h3>
+          <p class="card-desc">Coca-Cola, Sprite, Fanta y más variedades.</p>
+          <div class="card-footer">
+            <span class="card-price">$25</span>
+            <a href="https://wa.me/525621604532?text=Hola%2C%20quiero%20pedir%20un%20refresco%20%F0%9F%8C%AE" target="_blank" class="card-order">Pedir 🛒</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+<!-- FRASE PREMIUM -->
+
+<section class="frase-premium">
+  <div class="frase-content reveal">
+    <span class="frase-icon">🌮</span>
+    <h2>"El taco más rico<br>es el que se comparte"</h2>
+    <p>En Los Sarapes te recibimos como en casa — con sabor, sazón<br>y cariño auténtico desde Ecatepec.</p>
+  </div>
+</section>
+
+<!-- COMBO DEL DIA -->
+
+<section class="combo-dia">
+  <div class="combo-card reveal">
+    <div class="combo-texto">
+      <span class="combo-tag">🔥 Oferta Especial</span>
+      <h2>Combo Sarapes</h2>
+      <p>3 tacos al pastor + refresco + salsas a elegir.<br>¡El combo favorito de Ecatepec!</p>
+      <span>$85</span>
+      <a href="https://wa.me/525621604532?text=Hola%2C%20quiero%20el%20Combo%20Sarapes%20%F0%9F%8C%AE" target="_blank">
+        <button>Pedir combo ahora 🛒</button>
+      </a>
+    </div>
+    <img src="https://images.unsplash.com/photo-1552332386-f8dd00dc2f85?q=80&w=1200&auto=format&fit=crop" alt="Combo del día Los Sarapes">
+  </div>
+</section>
+
+<!-- OPINIONES -->
+
+<section class="opiniones" id="opiniones">
+
+  <div class="section-header reveal">
+    <span class="section-tag">Reseñas</span>
+    <h2>Lo que dicen nuestros clientes ⭐</h2>
+  </div>
+
+  <div class="opiniones-container">
+
+    <div class="opinion reveal">
+      <div class="stars">⭐⭐⭐⭐⭐</div>
+      <h3>Carlos M.</h3>
+      <p>"Los mejores tacos al pastor que he probado en Ecatepec. La piña fresca hace toda la diferencia. ¡Voy cada semana!"</p>
+      <span>Cliente frecuente — Ecatepec</span>
+    </div>
+
+    <div class="opinion reveal">
+      <div class="stars">⭐⭐⭐⭐⭐</div>
+      <h3>Ana López</h3>
+      <p>"La gringa es simplemente perfecta. El queso Oaxaca derretido con el pastor es una combinación imbatible."</p>
+      <span>Cliente frecuente — CDMX</span>
+    </div>
+
+    <div class="opinion reveal">
+      <div class="stars">⭐⭐⭐⭐⭐</div>
+      <h3>Luis Ramírez</h3>
+      <p>"Ambiente increíble, precios justos y las salsas son de otro nivel. El alambre es mi pedido favorito siempre."</p>
+      <span>Cliente frecuente — Ecatepec</span>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- GALERIA -->
+
+<section class="galeria" id="galeria">
+
+  <div class="section-header reveal">
+    <span class="section-tag">Galería</span>
+    <h2>Galería 🔥</h2>
+  </div>
+
+  <div class="galeria-container">
+
+    <div class="galeria-item reveal" onclick="openLightbox(this)">
+      <img src="https://images.unsplash.com/photo-1552332386-f8dd00dc2f85?q=80&w=1200&auto=format&fit=crop" alt="Tacos Los Sarapes">
+      <div class="galeria-overlay"><span>🔍 Ver foto</span></div>
+    </div>
+
+    <div class="galeria-item reveal" onclick="openLightbox(this)">
+      <img src="https://images.unsplash.com/photo-1615870216519-2f9fa575fa5c?q=80&w=1200&auto=format&fit=crop" alt="Tacos Los Sarapes">
+      <div class="galeria-overlay"><span>🔍 Ver foto</span></div>
+    </div>
+
+    <div class="galeria-item reveal" onclick="openLightbox(this)">
+      <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?q=80&w=1200&auto=format&fit=crop" alt="Tacos Los Sarapes">
+      <div class="galeria-overlay"><span>🔍 Ver foto</span></div>
+    </div>
+
+    <div class="galeria-item reveal" onclick="openLightbox(this)">
+      <img src="https://images.unsplash.com/photo-1613514785940-daed07799d9b?q=80&w=1200&auto=format&fit=crop" alt="Tacos al Pastor">
+      <div class="galeria-overlay"><span>🔍 Ver foto</span></div>
+    </div>
+
+    <div class="galeria-item reveal" onclick="openLightbox(this)">
+      <img src="https://images.unsplash.com/photo-1604467715878-83e57e8bc129?q=80&w=1200&auto=format&fit=crop" alt="Tacos Los Sarapes">
+      <div class="galeria-overlay"><span>🔍 Ver foto</span></div>
+    </div>
+
+    <div class="galeria-item reveal" onclick="openLightbox(this)">
+      <img src="https://imgs.search.brave.com/vH2zIc6sJBBTA9ky27pol9YB4cJP2igaWU9KGnc0KKM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzAyLzQ0LzA5LzE3/LzM2MF9GXzI0NDA5/MTc5MF9Fa01GcFl3/TXRNQzJlT1hReDRs/R2hpcEtPT3NWYXYx/Zi5qcGc" alt="Tacos Los Sarapes">
+      <div class="galeria-overlay"><span>🔍 Ver foto</span></div>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- LIGHTBOX -->
+
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+  <img id="lightbox-img" src="" alt="Foto ampliada">
+</div>
+
+<!-- CONTACTO -->
+
+<section class="contacto" id="contacto">
+
+  <div class="section-header reveal">
+    <span class="section-tag">Encuéntranos</span>
+    <h2>Contacto 📍</h2>
+  </div>
+
+  <div class="contacto-grid reveal">
+
+    <div class="contacto-card">
+      <span class="contacto-icon">📍</span>
+      <h3>Dirección</h3>
+      <p>Ecatepec,<br>Estado de México</p>
+    </div>
+
+    <div class="contacto-card">
+      <span class="contacto-icon">🕒</span>
+      <h3>Horarios</h3>
+      <p>Lunes a Domingo<br>1 PM – 12 AM</p>
+    </div>
+
+    <div class="contacto-card">
+      <span class="contacto-icon">📞</span>
+      <h3>Teléfono</h3>
+      <p>56 2160 4532</p>
+    </div>
+
+    <div class="contacto-card">
+      <span class="contacto-icon">💬</span>
+      <h3>WhatsApp</h3>
+      <a href="https://wa.me/525621604532" target="_blank" class="wa-link">Pedir ahora →</a>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+  <div class="footer-content">
+    <div class="footer-logo">
+      <img src="./logo.jpg.jpeg" alt="Los Sarapes">
+      <span>Los Sarapes</span>
+    </div>
+    <p>Tacos y Parrilla — Ecatepec, Estado de México</p>
+    <p class="footer-copy">© 2026 Taquería Los Sarapes 🌮 </p>
+  </div>
+</footer>
+
+<!-- WHATSAPP -->
+
+<a href="https://wa.me/525621604532" class="whatsapp" target="_blank" aria-label="Pedir por WhatsApp">
+  💬
+</a>
+
+<script src="script.js"></script>
+
+</body>
+</html>
